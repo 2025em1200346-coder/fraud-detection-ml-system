@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+
+# Raw downloaded data (reproducible via src/fetch_data.py)
+data/*.csv
+data/*.parquet
+data/.openml_cache/
+artifacts/test_split_holdout.csv
+artifacts/batch_predictions_holdout.csv
+reports/report.html
+!data/.gitkeep
+
+# OS & IDE
+.DS_Store
+.vscode/
+.idea/

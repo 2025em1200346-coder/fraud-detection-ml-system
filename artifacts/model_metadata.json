@@ -1,0 +1,291 @@
+{
+  "model_name": "Random Forest (Balanced)",
+  "model_version": "1.0.0",
+  "trained_at_utc": "2026-12-05T00:52:53.945234+00:00",
+  "features": [
+    "Amount",
+    "log1p_amount",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "hour_sin",
+    "hour_cos"
+  ],
+  "raw_api_features": [
+    "Time",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "Amount"
+  ],
+  "optimal_threshold": 0.335,
+  "train_fraud_prior": 0.002107,
+  "p99_train_amount": 1007.03,
+  "cost_config": {
+    "fn_cost_usd": 111.58,
+    "fp_cost_usd": 10.0,
+    "rationale": "FN cost set to Train mean fraud loss; FP cost set to $10 manual alert / cardholder friction."
+  },
+  "split_audit": {
+    "train": {
+      "rows": 170884,
+      "frauds": 360,
+      "fraud_rate_pct": 0.2107,
+      "time_range_hours": [
+        0.0,
+        33.44
+      ]
+    },
+    "val": {
+      "rows": 56961,
+      "frauds": 57,
+      "fraud_rate_pct": 0.1001,
+      "time_range_hours": [
+        33.44,
+        40.35
+      ]
+    },
+    "test": {
+      "rows": 56962,
+      "frauds": 75,
+      "fraud_rate_pct": 0.1317,
+      "time_range_hours": [
+        40.35,
+        48.0
+      ]
+    },
+    "chronological_order_verified": true
+  },
+  "validation_metrics": {
+    "Heuristic Amount Rule": {
+      "threshold": 0.5,
+      "pr_auc": 0.002,
+      "roc_auc": 0.498,
+      "precision": 0.0029,
+      "recall": 0.0351,
+      "f1_fraud": 0.0053,
+      "f1_macro": 0.4993,
+      "recall_at_80_precision": 0.0,
+      "recall_at_90_precision": 0.0,
+      "tp": 2,
+      "fp": 697,
+      "fn": 55,
+      "tn": 56207,
+      "expected_cost_usd": 13106.9,
+      "net_savings_usd": -6746.84
+    },
+    "Logistic Regression (Balanced)": {
+      "threshold": 0.99,
+      "pr_auc": 0.7796,
+      "roc_auc": 0.9743,
+      "precision": 0.4412,
+      "recall": 0.7895,
+      "f1_fraud": 0.566,
+      "f1_macro": 0.7827,
+      "recall_at_80_precision": 0.7368,
+      "recall_at_90_precision": 0.7368,
+      "tp": 45,
+      "fp": 57,
+      "fn": 12,
+      "tn": 56847,
+      "expected_cost_usd": 1908.96,
+      "net_savings_usd": 4451.1
+    },
+    "Random Forest (Balanced)": {
+      "threshold": 0.335,
+      "pr_auc": 0.7674,
+      "roc_auc": 0.9619,
+      "precision": 0.9348,
+      "recall": 0.7544,
+      "f1_fraud": 0.835,
+      "f1_macro": 0.9174,
+      "recall_at_80_precision": 0.7544,
+      "recall_at_90_precision": 0.7544,
+      "tp": 43,
+      "fp": 3,
+      "fn": 14,
+      "tn": 56901,
+      "expected_cost_usd": 1592.12,
+      "net_savings_usd": 4767.94
+    },
+    "HistGradientBoosting (Balanced)": {
+      "threshold": 0.61,
+      "pr_auc": 0.7494,
+      "roc_auc": 0.9679,
+      "precision": 0.5556,
+      "recall": 0.7895,
+      "f1_fraud": 0.6522,
+      "f1_macro": 0.8259,
+      "recall_at_80_precision": 0.7368,
+      "recall_at_90_precision": 0.7018,
+      "tp": 45,
+      "fp": 36,
+      "fn": 12,
+      "tn": 56868,
+      "expected_cost_usd": 1698.96,
+      "net_savings_usd": 4661.1
+    }
+  },
+  "test_metrics": {
+    "Heuristic Amount Rule": {
+      "threshold": 0.5,
+      "pr_auc": 0.0014,
+      "roc_auc": 0.382,
+      "precision": 0.0041,
+      "recall": 0.0267,
+      "f1_fraud": 0.0071,
+      "f1_macro": 0.5011,
+      "recall_at_80_precision": 0.0,
+      "recall_at_90_precision": 0.0,
+      "tp": 2,
+      "fp": 488,
+      "fn": 73,
+      "tn": 56399,
+      "expected_cost_usd": 13025.34,
+      "net_savings_usd": -4656.84
+    },
+    "Logistic Regression (Balanced)": {
+      "threshold": 0.99,
+      "pr_auc": 0.7567,
+      "roc_auc": 0.9816,
+      "precision": 0.4729,
+      "recall": 0.8133,
+      "f1_fraud": 0.598,
+      "f1_macro": 0.7987,
+      "recall_at_80_precision": 0.7333,
+      "recall_at_90_precision": 0.68,
+      "tp": 61,
+      "fp": 68,
+      "fn": 14,
+      "tn": 56819,
+      "expected_cost_usd": 2242.12,
+      "net_savings_usd": 6126.38
+    },
+    "Random Forest (Balanced)": {
+      "threshold": 0.335,
+      "pr_auc": 0.8162,
+      "roc_auc": 0.9392,
+      "precision": 0.8657,
+      "recall": 0.7733,
+      "f1_fraud": 0.8169,
+      "f1_macro": 0.9083,
+      "recall_at_80_precision": 0.7867,
+      "recall_at_90_precision": 0.72,
+      "tp": 58,
+      "fp": 9,
+      "fn": 17,
+      "tn": 56878,
+      "expected_cost_usd": 1986.86,
+      "net_savings_usd": 6381.64
+    },
+    "HistGradientBoosting (Balanced)": {
+      "threshold": 0.61,
+      "pr_auc": 0.7524,
+      "roc_auc": 0.9706,
+      "precision": 0.679,
+      "recall": 0.7333,
+      "f1_fraud": 0.7051,
+      "f1_macro": 0.8524,
+      "recall_at_80_precision": 0.7333,
+      "recall_at_90_precision": 0.68,
+      "tp": 55,
+      "fp": 26,
+      "fn": 20,
+      "tn": 56861,
+      "expected_cost_usd": 2491.6,
+      "net_savings_usd": 5876.9
+    }
+  },
+  "top_features_pr_auc_drop": [
+    {
+      "feature": "V4",
+      "importance": 0.05847
+    },
+    {
+      "feature": "V14",
+      "importance": 0.03999
+    },
+    {
+      "feature": "V12",
+      "importance": 0.03269
+    },
+    {
+      "feature": "V11",
+      "importance": 0.01081
+    },
+    {
+      "feature": "V10",
+      "importance": 0.00947
+    },
+    {
+      "feature": "V16",
+      "importance": 0.00857
+    },
+    {
+      "feature": "V17",
+      "importance": 0.00761
+    },
+    {
+      "feature": "V3",
+      "importance": 0.00611
+    },
+    {
+      "feature": "V8",
+      "importance": 0.0043
+    },
+    {
+      "feature": "V19",
+      "importance": 0.00378
+    }
+  ]
+}

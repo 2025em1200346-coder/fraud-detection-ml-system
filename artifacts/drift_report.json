@@ -1,0 +1,118 @@
+{
+  "clean_test_drift": [
+    {
+      "signal": "V4",
+      "psi": 0.1914,
+      "ks_stat": 0.1655,
+      "ks_pvalue": 3.18e-204,
+      "status": "WARNING"
+    },
+    {
+      "signal": "V14",
+      "psi": 0.1112,
+      "ks_stat": 0.1086,
+      "ks_pvalue": 7.21e-88,
+      "status": "WARNING"
+    },
+    {
+      "signal": "V12",
+      "psi": 0.2982,
+      "ks_stat": 0.1106,
+      "ks_pvalue": 4.75e-91,
+      "status": "CRITICAL"
+    },
+    {
+      "signal": "V11",
+      "psi": 0.4424,
+      "ks_stat": 0.1848,
+      "ks_pvalue": 8.84e-255,
+      "status": "CRITICAL"
+    },
+    {
+      "signal": "V10",
+      "psi": 0.0476,
+      "ks_stat": 0.0489,
+      "ks_pvalue": 4e-18,
+      "status": "NOMINAL"
+    },
+    {
+      "signal": "V16",
+      "psi": 0.0091,
+      "ks_stat": 0.0287,
+      "ks_pvalue": 1.66e-06,
+      "status": "NOMINAL"
+    },
+    {
+      "signal": "Amount",
+      "psi": 0.0082,
+      "ks_stat": 0.051,
+      "ks_pvalue": 1.1e-19,
+      "status": "NOMINAL"
+    },
+    {
+      "signal": "prediction_probability",
+      "psi": 0.0022,
+      "ks_stat": 0.0781,
+      "ks_pvalue": 1.57e-45,
+      "status": "NOMINAL"
+    }
+  ],
+  "simulated_shift_drift": [
+    {
+      "signal": "V4",
+      "psi": 1.0714,
+      "ks_stat": 0.4103,
+      "ks_pvalue": 0.0,
+      "status": "CRITICAL"
+    },
+    {
+      "signal": "V14",
+      "psi": 0.1112,
+      "ks_stat": 0.1086,
+      "ks_pvalue": 7.21e-88,
+      "status": "WARNING"
+    },
+    {
+      "signal": "V12",
+      "psi": 0.2982,
+      "ks_stat": 0.1106,
+      "ks_pvalue": 4.75e-91,
+      "status": "CRITICAL"
+    },
+    {
+      "signal": "V11",
+      "psi": 0.4424,
+      "ks_stat": 0.1848,
+      "ks_pvalue": 8.84e-255,
+      "status": "CRITICAL"
+    },
+    {
+      "signal": "V10",
+      "psi": 0.0476,
+      "ks_stat": 0.0489,
+      "ks_pvalue": 4e-18,
+      "status": "NOMINAL"
+    },
+    {
+      "signal": "V16",
+      "psi": 0.0091,
+      "ks_stat": 0.0287,
+      "ks_pvalue": 1.66e-06,
+      "status": "NOMINAL"
+    },
+    {
+      "signal": "Amount",
+      "psi": 4.8638,
+      "ks_stat": 0.435,
+      "ks_pvalue": 0.0,
+      "status": "CRITICAL"
+    },
+    {
+      "signal": "prediction_probability",
+      "psi": 0.0021,
+      "ks_stat": 0.0593,
+      "ks_pvalue": 2.08e-26,
+      "status": "NOMINAL"
+    }
+  ]
+}

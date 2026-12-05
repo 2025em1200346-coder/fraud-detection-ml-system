@@ -1,0 +1,30 @@
+{
+  "sequential_api": {
+    "requests": 500,
+    "mean_ms": 16.32,
+    "p50_ms": 16.41,
+    "p95_ms": 17.221,
+    "p99_ms": 25.711,
+    "min_ms": 13.866,
+    "max_ms": 43.841,
+    "throughput_rps": 61.27
+  },
+  "concurrent_api": {
+    "requests": 400,
+    "mean_ms": 71.789,
+    "p50_ms": 71.154,
+    "p95_ms": 90.342,
+    "p99_ms": 98.567,
+    "min_ms": 43.503,
+    "max_ms": 111.692,
+    "throughput_rps": 107.99,
+    "workers": 8
+  },
+  "batch_cli": {
+    "records_scored": 56962,
+    "flagged_fraud_count": 67,
+    "elapsed_seconds": 0.264,
+    "throughput_records_per_sec": 215747.4,
+    "output_path": "/Users/nivedav/bits/mlm/mini-production-ml-system/artifacts/batch_predictions_holdout.csv"
+  }
+}
